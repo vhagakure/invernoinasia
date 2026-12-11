@@ -125,6 +125,33 @@ h1 img { width: min(100%, 527px); height: auto; }
 .hero-leaf-start { top: -3.2%; left: -3.3%; width: clamp(49px, 8vw, 116px); transform: rotate(-16deg); }
 .hero-leaf-end { right: -2%; bottom: -3%; transform: rotate(12deg); }
 
+.visit-actions { background: var(--cream); padding-block: 14px 18px; }
+.visit-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 16px);
+  max-width: 480px;
+}
+.visit-link {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: .55em;
+  padding: 8px clamp(6px, 2vw, 16px);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: clamp(.82rem, 3.8vw, 1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  text-decoration: none;
+}
+.visit-booking { background: var(--pink); }
+@media (hover: hover) {
+  .visit-link:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+}
+
 .menu { background: var(--ink); color: var(--cream); padding-block: 48px 65px; }
 .menu-header { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 23px; }
 .menu h2, .story h2 { margin: 0; font: 900 clamp(3rem, 6vw, 5.25rem)/.9 var(--display); letter-spacing: -.012em; }
