@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Inverno in Asia, la drink list stagionale di MOMI Taranto. Scopri i cinque drink, i loro ingredienti e il racconto del menu.">
   <title>Inverno in Asia • MOMI TARANTO</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=menu-mobile">
   <script src="menu.js" defer></script>
 </head>
 <body id="inizio">
@@ -15,6 +15,7 @@
       <a class="brand" href="#inizio" aria-label="MOMI Taranto, inizio"><img src="assets/cover-logo.webp" alt="MOMI Taranto" width="510" height="202"></a>
       <nav class="header-nav" aria-label="Navigazione della pagina">
         <a class="story-link" href="#il-racconto">Il racconto</a>
+        <a class="story-link mobile-food-link" href="#menu-taranto" aria-label="Menu di Taranto">Menu</a>
         <a class="header-link" href="#drink-list">Drink list <span class="arrow down-right" aria-hidden="true"></span></a>
       </nav>
     </div>
@@ -85,11 +86,12 @@
         </div>
       </div>
     </section>
-    <section class="food-menu" aria-labelledby="food-menu-title">
+    <section class="food-menu" id="menu-taranto" aria-labelledby="food-menu-title" tabindex="-1">
       <div class="wrap food-menu-inner">
         <h2 id="food-menu-title">Cosa si mangia da MOMI?</h2>
-        <a class="visit-link" href="https://momipoke.com/menu/taranto">
+        <a class="visit-link" href="https://momipoke.com/menu/taranto" target="_blank" rel="noopener">
           Vedi il menu <span class="arrow up-right" aria-hidden="true"></span>
+          <span class="visually-hidden">(si apre in una nuova scheda)</span>
         </a>
       </div>
     </section>

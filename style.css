@@ -47,6 +47,7 @@ img { display: block; max-width: 100%; }
 .header-nav { display: flex; align-items: center; gap: clamp(8px, 2.4vw, 26px); }
 .header-nav a, .footer-top, .pdf-link { font-weight: 800; text-underline-offset: .23em; }
 .header-nav a, .footer-inner a { display: inline-flex; min-height: 44px; align-items: center; gap: .55em; }
+.header-nav .mobile-food-link { display: none; }
 .story-link { text-decoration: none; }
 .story-link:hover { text-decoration: underline; }
 .header-link { text-decoration: none; border: 1.5px solid var(--ink); padding: 7px 16px; border-radius: 999px; white-space: nowrap; }
@@ -342,9 +343,10 @@ body:has(dialog[open]) { overflow: hidden; }
   html { scroll-padding-top: 64px; }
   .wrap { width: calc(100% - 32px); }
   .header-inner { min-height: 60px; gap: 8px; }
-  .brand { flex-basis: 94px; }
-  .header-nav { gap: 10px; }
-  .header-nav a { font-size: .84rem; }
+  .brand { flex-basis: 94px; min-width: 0; }
+  .header-nav { gap: 8px; }
+  .header-nav a { font-size: .82rem; white-space: nowrap; }
+  .header-nav .mobile-food-link { display: inline-flex; min-width: 44px; justify-content: center; }
   .header-link { padding: 7px 10px; }
   .hero { padding-block: 12px 17px; }
   .hero-inner {
@@ -402,6 +404,8 @@ body:has(dialog[open]) { overflow: hidden; }
   .dialog-info h3 { margin-top: 16px; }
 }
 @media (max-width: 360px) {
+  .header-inner, .header-nav { gap: 5px; }
+  .header-link { padding-inline: 7px; }
   .card-name { font-size: 1.3rem; min-height: 2.8em; }
 }
 @media (prefers-reduced-motion: reduce) {
