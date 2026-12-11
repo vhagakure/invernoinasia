@@ -289,6 +289,21 @@ h1 img { width: min(100%, 527px); height: auto; }
 .story-quote figcaption { display: flex; flex-direction: column; align-items: start; font-size: .85rem; font-weight: 800; }
 .story-quote img { width: 130px; height: auto; }
 
+.food-menu { background: var(--ink); padding-block: clamp(22px, 4vw, 52px); }
+.food-menu-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: clamp(18px, 3.2vw, 42px);
+  border: 2px solid var(--pink);
+  background: var(--green);
+  box-shadow: inset 0 0 0 4px var(--green), inset 0 0 0 5px var(--ink);
+}
+.food-menu h2 { margin: 0; font: 900 clamp(2rem, 5vw, 4.25rem)/.95 var(--display); }
+.food-menu .visit-link { min-width: min(100%, 176px); background: var(--cream); }
+
 footer { background: var(--cream); padding-block: 15px; border-top: 2px solid var(--ink); }
 footer img { width: 105px; }
 dialog { width: min(730px, calc(100% - 30px)); padding: 0; border: 2px solid var(--ink); background: var(--cream); color: var(--ink); overflow: hidden; }
@@ -371,6 +386,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .story-lantern { left: 7%; }
   .story-leaf { right: 6%; }
   .story-copy { padding: 21px 17px 23px; }
+  .food-menu .visit-link { width: 100%; }
   .footer-inner { gap: 9px; flex-wrap: wrap; font-size: .8rem; }
   footer img { width: 72px; }
 }
