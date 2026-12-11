@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inverno in Asia, la drink list stagionale di MOMI Taranto. Scopri i cinque drink, i loro ingredienti e il racconto del menu.">
+  <title>Inverno in Asia • MOMI TARANTO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+</head>
+<body id="inizio">
+  <a class="skip" href="#drink-list">Vai alla drink list</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inizio" aria-label="MOMI Taranto, inizio"><img src="assets/cover-logo.webp" alt="MOMI Taranto" width="510" height="202"></a>
+      <nav class="header-nav" aria-label="Navigazione della pagina">
+        <a class="story-link" href="#il-racconto">Il racconto</a>
+        <a class="header-link" href="#drink-list">Drink list <span class="arrow down-right" aria-hidden="true"></span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titolo">
+      <div class="wrap hero-inner">
+        <div class="hero-heading">
+          <p class="eyebrow"><img src="assets/cover-kicker.webp" alt="Seasonal Drink List" width="520" height="64"></p>
+          <h1 id="titolo"><img src="assets/cover-title.webp" srcset="assets/cover-title-small.webp 560w, assets/cover-title.webp 825w" sizes="(max-width: 700px) min(74vw, 330px), (max-width: 1200px) 36vw, 527px" alt="Inverno in Asia" width="825" height="502" fetchpriority="high"></h1>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img class="hero-tiger" src="assets/cover-tiger.webp" srcset="assets/cover-tiger-small.webp 580w, assets/cover-tiger.webp 1000w" sizes="(max-width: 700px) min(74vw, 330px), (max-width: 1200px) 52vw, 670px" width="1000" height="667" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-action">
+          <p class="hero-lead">Un viaggio tra rituali,<br class="hero-break"> suggestioni e contrasti.</p>
+          <a class="primary" href="#drink-list">Scopri i drink <span class="arrow down" aria-hidden="true"></span></a>
+        </div>
+        <img class="hero-leaf hero-leaf-start" src="assets/cover-leaf.webp" width="410" height="408" alt="">
+        <img class="hero-leaf hero-leaf-end" src="assets/cover-leaf.webp" width="410" height="408" alt="">
+      </div>
+    </section>
+    <section class="menu" id="drink-list" aria-labelledby="menu-title" tabindex="-1">
+      <div class="wrap">
+        <div class="menu-header">
+          <h2 id="menu-title">La drink list</h2>
+          <div class="filters" role="group" aria-label="Filtra i drink" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">Tutti</button>
+            <button type="button" data-filter="cocktail" aria-pressed="false">Cocktail</button>
+            <button type="button" data-filter="zero" aria-pressed="false">Analcolico</button>
+          </div>
+        </div>
+        <p class="visually-hidden" id="filter-status" role="status"></p>
+        <div class="cards" id="cards"></div>
+        <noscript><p>Consulta il <a class="pdf-link" href="assets/drink-list.pdf">menu originale in PDF</a>.</p></noscript>
+      </div>
+    </section>
+    <section class="story" id="il-racconto" aria-labelledby="story-title">
+      <div class="wrap story-layout">
+        <div class="story-art">
+          <img class="story-lantern" src="assets/print-lantern.svg" width="63" height="108" alt="" loading="lazy">
+          <img class="story-words" src="assets/print-editorial.svg" width="172" height="113" alt="Rituali, contrasti, suggestioni" loading="lazy">
+          <img class="story-leaf" src="assets/print-leaf.svg" width="119" height="121" alt="" loading="lazy">
+        </div>
+        <div class="story-copy">
+          <h2 id="story-title">Il racconto</h2>
+          <p>Un viaggio tra rituali, suggestioni e contrasti. Cinque interpretazioni dell’inverno asiatico, dove ingredienti ricercati, note speziate, accenti floreali e sfumature tropicali si incontrano.</p>
+          <p>Tradizione e contemporaneità si fondono in un’esperienza che esplora nuovi equilibri di gusto. L’inverno, da una prospettiva diversa. Quella di MOMI.</p>
+          <figure class="story-quote">
+            <blockquote>
+              <p>Ogni creazione nasce da una curiosità, prende forma attraverso la ricerca e trova la propria identità nel bicchiere. Il resto è tutto da scoprire. Come l’inverno in Asia.</p>
+            </blockquote>
+            <figcaption>
+              <img src="assets/print-signature.svg" width="153" height="46" alt="" loading="lazy">
+              <span>Alessandra Portone</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a href="#inizio" aria-label="MOMI Taranto, torna all'inizio"><img src="assets/cover-logo.webp" alt="MOMI Taranto" width="510" height="202"></a>
+      <a class="pdf-link" href="assets/drink-list.pdf">Menu originale (PDF) <span class="arrow up-right" aria-hidden="true"></span></a>
+      <a class="footer-top" href="#inizio">Torna su ↑</a>
+    </div>
+  </footer>
+  <dialog id="drink-dialog" aria-labelledby="drink-name"></dialog>
+</body>
+</html>
