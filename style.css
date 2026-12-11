@@ -322,7 +322,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .eyebrow { margin-bottom: 9px; }
   .eyebrow img { width: clamp(128px, 48%, 175px); margin-inline: auto; }
   h1 img { width: min(94%, 330px); margin-inline: auto; }
-  .hero-art { width: min(96%, 330px); margin: -5% auto -2%; }
+  .hero-art { width: 96%; max-width: 330px; margin: 0 auto 10px; }
   .hero-tiger { width: 100%; margin: 0; }
   .hero-lead { margin: 0 auto 9px; padding: 3px 6px; font-size: .9rem; }
   .hero-break { display: none; }
